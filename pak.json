@@ -1,0 +1,13 @@
+{
+  "name": "Favorites Manager",
+  "version": "1.0.0",
+  "type": "TOOL",
+  "description": "Quickly launch, and edit, your favorite games and apps",
+  "author": "Mike Cosentino",
+  "release_filename": "Favorites Manager.pak.zip",
+  "platforms": [
+    "tg5040",
+    "tg5050"
+  ],
+  "launch": "launch.sh"
+}

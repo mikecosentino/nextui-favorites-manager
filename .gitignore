@@ -1,0 +1,11 @@
+# Claude Code session/tooling state -- not part of the pak, and
+# settings.local.json can carry local permission rules with device
+# credentials in them.
+.claude/
+
+# Build artifacts (Pak Store submission zips)
+*.zip
+
+# macOS
+.DS_Store
+._*
